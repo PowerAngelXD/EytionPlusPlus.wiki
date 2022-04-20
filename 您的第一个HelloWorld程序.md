@@ -22,3 +22,16 @@ hello world!
 ```
 2
 ```
+当然了，您也不能光靠epp-console内来运行您的代码，您还可以通过epp代码文件来运行代码：\
+您需要先创建一个后缀为“.epp”的文件，并在里面输入：
+```go
+println("hello world!");
+```
+然后通过release中的epp，使用参数命令：
+```
+.\epp -f test.epp
+```
+如果是在cli中运行，则应该这么写：
+```
+run test.epp
+```
